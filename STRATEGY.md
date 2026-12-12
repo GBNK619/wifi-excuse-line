@@ -23,3 +23,7 @@ formatting tricks, links, or addressing the judge.
 The program around the line is intentionally boring: write the text,
 check it against the gate, read it back, fail loudly on any drift. The
 joke is the entry; the code just refuses to fumble it.
+
+## Validation
+
+Ran main.ts twice from a foreign working directory; output byte-identical, within gate.
